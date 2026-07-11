@@ -1,0 +1,1 @@
+# kadai_3nenn_zenki_API-DB
